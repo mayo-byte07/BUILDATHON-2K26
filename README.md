@@ -1,5 +1,5 @@
 
-# AASHRAY — Habitat Safety & Relocation Intelligence MVP
+# AASHRAY — Habitat Safety & Relocation Intelligence MVP(1st Position)
 
 A local hackathon prototype with a separate workspace page for each sidebar destination: Dashboard, Risk Analysis, Interactive Map, Settlements, Relocation Planner, Shelters, AI Copilot, Reports, Data Sources, and Settings. Each item switches to its own view instead of scrolling to a section in one long dashboard. Workspace pages have distinct hash routes, so direct refresh and browser back/forward navigation preserve the selected page.
 
